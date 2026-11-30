@@ -5,6 +5,7 @@ Exploratory data analysis of 50 employee records. Marketing has the highest aver
 <p align="center">
   <img src="images/average-salary-by-department.png" alt="Average monthly salary by department" width="600">
 </p>
+
 ## Overview
 The dataset has 50 employees and 9 columns: ID, name, department, years of experience, education level, age, gender, city and monthly salary. There are no missing values. The notebook uses summary statistics, histograms, boxplots, a pair plot and a correlation matrix to find patterns in salary.
 
@@ -26,6 +27,7 @@ The mean salary is higher than the median, so the salary distribution is slightl
 <p align="center">
   <img src="images/correlation-matrix.png" alt="Correlation matrix of the numeric features" width="600">
 </p>
+
 ## Approach
 - Check the shape, data types and missing values.
 - Compute summary statistics (mean, median, standard deviation, min, max) for experience, age and salary.
@@ -45,7 +47,6 @@ salary-analysis/
 │   └── salary-distribution.png
 ├── notebooks/
 │   └── employee-salary-analysis.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
